@@ -13,7 +13,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Woolly Bug Hook Finder", "operatingSystem": "iOS 17.0 or later; iPhone and iPad", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "url": "https://woollybug.com/hook-finder/", "downloadUrl": "https://apps.apple.com/gb/app/fly-tying-woolly-bug/id6757226309", "description": "Search 700+ fly tying hooks from 16 manufacturers by shank, wire, gape and eye, and find equivalents across brands."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a fly tying hook chart?", "acceptedAnswer": {"@type": "Answer", "text": "A fly tying hook chart lists hooks by manufacturer and model alongside their specifications — size range, wire strength, shank length, gape and eye type — so tyers can pick the right hook for a pattern. Traditional charts are static PDFs covering a single brand; the Woolly Bug Hook Finder is a searchable database covering 700+ hooks from 16 manufacturers."}}, {"@type": "Question", "name": "What is a hook comparison chart?", "acceptedAnswer": {"@type": "Answer", "text": "A hook comparison chart (or cross-reference chart) maps equivalent hooks across manufacturers — for example, which Ahrex or Fulling Mill hook matches a given Tiemco model. Hook Finder does this instantly by comparing real specifications rather than relying on out-of-date printed tables."}}, {"@type": "Question", "name": "How do I find equivalent fly tying hooks?", "acceptedAnswer": {"@type": "Answer", "text": "Search for the hook you know in the Woolly Bug app — by brand and model — and Hook Finder shows comparable hooks from other manufacturers matched on shank length, wire strength, gape and eye type."}}, {"@type": "Question", "name": "Can I compare Tiemco to Ahrex hooks?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both Tiemco and Ahrex are in the database, along with 14 other manufacturers, so you can cross-reference models between any of them."}}, {"@type": "Question", "name": "Can I find barbless alternatives?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every hook in the database records whether it is barbed or barbless, so you can filter for barbless equivalents of any hook — ideal for competition anglers and catch-and-release fisheries."}}, {"@type": "Question", "name": "Which manufacturers are included?", "acceptedAnswer": {"@type": "Answer", "text": "Ahrex, Dai-Riki, Daiichi, Demmon, Fario, Fasna, Firehole, Fulling Mill, Gamakatsu, Hanák, Hends, Kamasan, Mustad, Partridge, Sprite and Tiemco — with more added in updates."}}, {"@type": "Question", "name": "Can I use Hook Finder without the app?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hook Finder lives in the Woolly Bug app, where you can search all 700+ hooks, filter by specification and see equivalents across brands. Reference pages for individual models are published on woollybug.com/hooks/ for looking something up, but comparing and finding equivalents is done in the app."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://woollybug.com/"}, {"@type": "ListItem", "position": 2, "name": "Hook Finder", "item": "https://woollybug.com/hook-finder/"}]}</script>
 <style>
 .hf-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-bottom:40px}
-.label{display:inline-block;font-size:15px;font-weight:600;color:var(--cocoa);background:var(--tan-fill);padding:7px 16px;border-radius:99px;margin-bottom:24px}
+.label{display:inline-block;font-size:15px;font-weight:600;color:var(--cocoa);background:var(--tan);padding:7px 16px;border-radius:99px;margin-bottom:24px}
 .hf-hero h1{font:800 clamp(48px,6.6vw,84px)/.96 var(--display);letter-spacing:-.025em;margin-bottom:22px}
 .hf-hero .lede{font-size:clamp(18px,1.9vw,21px);line-height:1.5;max-width:34ch;margin-bottom:30px}
 .facts{display:flex;gap:36px;margin-top:40px}
@@ -21,15 +21,19 @@
 .facts span{font-size:14px;color:var(--muted)}
 .stage{position:relative;justify-self:center}
 .phone{position:relative;width:min(320px,78vw);border-radius:48px;padding:11px;
-  background:linear-gradient(145deg,#4a3f38,#1f1916 60%,#3a312b);box-shadow:0 0 0 1px #5a4d44 inset,var(--phone-shadow)}
-.phone img{width:100%;height:auto;border-radius:38px}
+  background:linear-gradient(145deg,#4a3f38,#1f1916 60%,#3a312b);box-shadow:0 0 0 1px #5a4d44 inset,0 40px 80px -20px rgba(0,0,0,.7)}
+.phone img,.phone video{display:block;width:100%;height:auto;border-radius:38px}
+.phone.has-video::after{display:none}   /* the recording has its own Dynamic Island */
+.beads .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.beads .phone{justify-self:center;width:min(300px,78vw)}
+@media (max-width:900px){.beads .wrap{grid-template-columns:1fr}}
 .phone::after{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:86px;height:25px;border-radius:20px;background:#0d0a09}
 .match{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:#FEF7EF;color:var(--cocoa);
-  font-size:14px;line-height:1.25;box-shadow:var(--float-shadow)}
+  font-size:14px;line-height:1.25;box-shadow:0 18px 34px -12px rgba(0,0,0,.65)}
 .match b{display:block;font-size:15px}
 .match i{font-style:normal;font-weight:700;font-size:13px;padding:5px 10px;border-radius:10px;color:#fff}
 .match.m1{left:-120px;top:38%;transform:rotate(-4deg)}.match.m1 i{background:#5E8C4A}
-.match.m2{left:-70px;top:54%;transform:rotate(3deg)}.match.m2 i{background:#C08A3E}
+.match.m2{left:-70px;top:54%;transform:rotate(3deg)}.match.m2 i{background:#5E8C4A}
 .sec{padding:90px 0 20px}
 .sec h2{font:800 clamp(34px,4.4vw,54px)/1 var(--display);letter-spacing:-.02em;margin-bottom:14px}
 .sec .intro{color:var(--muted);font-size:19px;max-width:52ch;margin-bottom:36px}
@@ -47,7 +51,7 @@
 .eq i{font-style:normal;font-weight:700;font-size:13px;padding:4px 9px;border-radius:9px;color:#fff;background:#5E8C4A}.eq i.am{background:#C08A3E}
 .specs{display:flex;flex-wrap:wrap;gap:8px}
 .specs span{padding:7px 12px;border-radius:99px;border:1px solid var(--grain);font-size:14px;color:var(--linen)}
-.specs span.on{background:var(--tan-fill);color:var(--cocoa);border-color:var(--tan-fill);font-weight:600}
+.specs span.on{background:var(--tan);color:var(--cocoa);border-color:var(--tan);font-weight:600}
 .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .brands span{display:block;padding:22px 20px;border-radius:20px;background:var(--bench);border:1px solid var(--grain);font:700 20px var(--display)}
 .note{color:var(--muted);font-size:15px;margin-top:18px}
@@ -56,7 +60,7 @@
 .vs .h{border-top:0;font:700 20px var(--display);padding:22px 26px}
 .vs .old{color:var(--muted);background:var(--peat)}
 .vs .new{background:var(--bench);color:var(--linen)}
-.vs .new.h{background:var(--tan-fill);color:var(--cocoa)}
+.vs .new.h{background:var(--tan);color:var(--cocoa)}
 .faqs{max-width:780px}
 @media (max-width:900px){
   .hf-hero .wrap{grid-template-columns:1fr}
@@ -66,9 +70,7 @@
 }
 </style>
 <meta name="apple-itunes-app" content="app-id=6757226309">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#FEF7EF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1A1512" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1A1512">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
@@ -119,9 +121,9 @@ alt=""></noscript>
       <div class="facts"><div><b>700+</b><span>hooks</span></div><div><b>16</b><span>makers</span></div><div><b>7</b><span>searchable specs</span></div></div>
     </div>
     <div class="stage">
-      <div class="phone"><img src="/assets/v2/screens/hook-finder.jpg" alt="Hook Finder search for Klinkhamer showing specifications and equivalent hooks" width="720" height="1349"></div>
-      <div class="match m1" aria-hidden="true"><span><b>Daiichi 1160 Bronze</b>Category, shank, wire, gape</span><i>100%</i></div>
-      <div class="match m2" aria-hidden="true"><span><b>Hanak H310 BL</b>Shank, wire, gape</span><i>75%</i></div>
+      <div class="phone has-video"><video data-loop src="/assets/v2/video/hook-finder-loop.mp4" poster="/assets/v2/video/hook-finder-loop.jpg" width="640" height="1392" muted loop playsinline preload="metadata" aria-label="Hook Finder search for Firehole 419 showing its specifications and 100% equivalents, including the TMC 100 Bronze already in the inventory"></video></div>
+      <div class="match m1" aria-hidden="true"><span><b>TMC 100 Bronze</b>Already in your inventory</span><i>100%</i></div>
+      <div class="match m2" aria-hidden="true"><span><b>Dai-Riki #320</b>Category, shank, wire, gape</span><i>100%</i></div>
     </div>
   </div>
 </section>
@@ -147,6 +149,16 @@ alt=""></noscript>
         <h3>Filter by spec</h3><p>Narrow 700+ hooks down to the handful that suit the pattern you're about to tie.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="sec beads">
+  <div class="wrap">
+    <div>
+      <h2>Bead sizes, built in</h2>
+      <p class="intro">Tap Bead Chart in Hook Finder for slotted and countersunk tungsten bead sizes by hook size. A size 16 takes 2.0, 2.3 or 2.8mm slotted, or 2.0mm countersunk.</p>
+    </div>
+    <div class="phone has-video"><video data-loop src="/assets/v2/video/bead-chart-loop.mp4" poster="/assets/v2/video/bead-chart-loop.jpg" width="640" height="1392" muted loop playsinline preload="none" aria-label="The Bead Sizing Chart in Hook Finder, listing slotted and countersunk tungsten bead sizes by hook size"></video></div>
   </div>
 </section>
 
@@ -205,5 +217,6 @@ alt=""></noscript>
   </div>
 </footer>
 <script src="/assets/v2/analytics.js" defer></script>
+<script src="/assets/v2/demo-video.js" defer></script>
 </body>
 </html>
